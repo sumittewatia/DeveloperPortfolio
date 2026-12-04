@@ -1,0 +1,16 @@
+List Files - Q1
+
+Command Used:
+ls -la
+
+Output Example:
+total 16
+drwxr-xr-x 1 sumittewatia 4096 Dec 4 19:00 .
+drwxr-xr-x 1 sumittewatia 4096 Dec 4 19:00 ..
+-rw-r--r-- 1 sumittewatia  220 Dec 4 19:00 Current_Directory.txt
+-rw-r--r-- 1 sumittewatia  240 Dec 4 19:00 Operating_System.txt
+
+Explanation:
+ls command lists all files and folders.
+ls -la shows hidden files also with details like
+permissions, size and date.
