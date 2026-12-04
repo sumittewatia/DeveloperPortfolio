@@ -1,0 +1,17 @@
+Remove Directory - Q1
+
+Command Used:
+rmdir MyFolder
+
+Explanation:
+rmdir command is used to delete an empty
+directory or folder in Linux.
+
+Example:
+rmdir DeveloperPortfolio
+This will delete the folder named DeveloperPortfolio
+if it is empty.
+
+Note:
+To delete a folder with files inside it,
+rm -r command is used.
