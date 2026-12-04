@@ -1,0 +1,12 @@
+Create Directory - Q1
+
+Command Used:
+mkdir MyFolder
+
+Explanation:
+mkdir command is used to create a new directory
+or folder in Linux.
+
+Example:
+mkdir DeveloperPortfolio
+This will create a folder named DeveloperPortfolio.
