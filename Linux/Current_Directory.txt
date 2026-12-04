@@ -1,0 +1,11 @@
+Current Directory - Q1
+
+Current Directory Path:
+C:\Users\sumittewatia\DeveloperPortfolio
+
+Command Used:
+pwd
+
+Explanation:
+pwd command shows the present working directory
+where the user is currently working in terminal.
